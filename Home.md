@@ -2,4 +2,4 @@
 
 This is the Home page and has all the links to all the pages you will ever need to see in this Wiki. This page is frequently updated.
 
-* [About the Author](About\ Author.md)
+* [About the Author](About-Author)
