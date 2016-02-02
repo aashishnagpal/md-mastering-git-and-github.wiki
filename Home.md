@@ -5,3 +5,4 @@ This is the Home page and has links to all the pages you will ever need to see i
 * [About the Author](About-Author)
 
 ![Me enjoying at a Restaurant](./images/me.jpeg)
+[[images/me.jpeg]]
